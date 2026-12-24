@@ -1,0 +1,21 @@
+# Dependencies & Environments
+.venv/
+venv/
+node_modules/
+__pycache__/
+*.pyc
+
+# Environment & Secrets
+.env
+.env.local
+
+# Database & Uploads
+*.db
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# Build Outputs
+frontend/dist/
+frontend/build/
+.DS_Store
+Thumbs.db
